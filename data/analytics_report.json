@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-28",
+  "generated_at": "2026-11-29",
   "top_pages": [
     {
       "page": "/",
-      "views": 125
+      "views": 105
     },
     {
       "page": "/judgments/plj-2012-lahore-326-possession-can-not-be-restored-through-illegal-dispossession",
@@ -11,11 +11,11 @@
     },
     {
       "page": "/topics/civil-law",
-      "views": 18
+      "views": 17
     },
     {
       "page": "/topics/criminal-law",
-      "views": 18
+      "views": 16
     },
     {
       "page": "/study-guides",
@@ -27,18 +27,10 @@
     },
     {
       "page": "/case-highlights",
-      "views": 9
-    },
-    {
-      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
-      "views": 9
-    },
-    {
-      "page": "/browse",
       "views": 8
     },
     {
-      "page": "/judgments/plj-2014-consent-of-wali-is-not-mandatory-for-nikah",
+      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
       "views": 8
     },
     {
@@ -47,6 +39,10 @@
     },
     {
       "page": "/articles",
+      "views": 7
+    },
+    {
+      "page": "/judgments/plj-2014-consent-of-wali-is-not-mandatory-for-nikah",
       "views": 7
     },
     {
@@ -60,6 +56,10 @@
     {
       "page": "/topics/labour-service",
       "views": 6
+    },
+    {
+      "page": "/browse",
+      "views": 5
     }
   ],
   "top_searches": [
@@ -92,10 +92,6 @@
       "count": 2
     },
     {
-      "value": "161",
-      "count": 2
-    },
-    {
       "value": "17/22",
       "count": 2
     },
@@ -121,6 +117,10 @@
     },
     {
       "value": "A",
+      "count": 2
+    },
+    {
+      "value": "AIR 1933",
       "count": 2
     }
   ],
