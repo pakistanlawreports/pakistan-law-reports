@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -18,9 +18,9 @@
     {
       "query": "pakistan law site",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 72.6
+      "position": 71.8
     },
     {
       "query": "pakistan law website",
@@ -76,9 +76,9 @@
     {
       "page": "https://www.pakistanlawreports.com/",
       "clicks": 5,
-      "impressions": 39,
-      "ctr": 12.82,
-      "position": 42.1
+      "impressions": 38,
+      "ctr": 13.16,
+      "position": 41.2
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2021-lahore-605-after-death-of-mother-maternal-grandmother-has-preferential",
@@ -165,18 +165,18 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/46-2014-r-a-civil-revision-zafar-iqbal-applicant-v-s-mst-qaiser-jehan-others-respondent",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/462-2013-suit-sajid-ali-qureshi-plaintiff-v-s-v-s-saleem-dawood-defendant",
       "clicks": 1,
       "impressions": 1,
       "ctr": 100,
       "position": 3
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/599-2009-i-t-r-a-m-s-karachi-electric-supply-corporation-ltd-applicant-v-s-the-commissione",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
     }
   ]
 }
