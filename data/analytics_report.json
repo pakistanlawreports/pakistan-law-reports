@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-29",
+  "generated_at": "2026-11-30",
   "top_pages": [
     {
       "page": "/",
-      "views": 105
+      "views": 83
     },
     {
       "page": "/judgments/plj-2012-lahore-326-possession-can-not-be-restored-through-illegal-dispossession",
@@ -15,50 +15,50 @@
     },
     {
       "page": "/topics/criminal-law",
-      "views": 16
+      "views": 13
     },
     {
       "page": "/study-guides",
-      "views": 12
-    },
-    {
-      "page": "/lawyers",
-      "views": 11
-    },
-    {
-      "page": "/case-highlights",
-      "views": 8
+      "views": 10
     },
     {
       "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
-      "views": 8
-    },
-    {
-      "page": "/legal-texts",
-      "views": 8
+      "views": 7
     },
     {
       "page": "/articles",
-      "views": 7
+      "views": 6
     },
     {
       "page": "/judgments/plj-2014-consent-of-wali-is-not-mandatory-for-nikah",
-      "views": 7
+      "views": 6
     },
     {
       "page": "/judgments/the-industrial-and-commercial-employment-standing-orders-ordinance-1968",
-      "views": 7
-    },
-    {
-      "page": "/whats-new",
-      "views": 7
+      "views": 6
     },
     {
       "page": "/topics/labour-service",
       "views": 6
     },
     {
-      "page": "/browse",
+      "page": "/case-highlights",
+      "views": 5
+    },
+    {
+      "page": "/judgments/426-2019-spl-cus-ref-a-united-refrigeration-industires-ltd-applicant-v-s-director-d-i-i-fb",
+      "views": 5
+    },
+    {
+      "page": "/judgments/plj-2012-lahore-111-revision-in-case-of-partition-suit",
+      "views": 5
+    },
+    {
+      "page": "/lawyers",
+      "views": 5
+    },
+    {
+      "page": "/whats-new",
       "views": 5
     }
   ],
@@ -116,11 +116,11 @@
       "count": 2
     },
     {
-      "value": "A",
+      "value": "Bhadur 's the",
       "count": 2
     },
     {
-      "value": "AIR 1933",
+      "value": "NLR",
       "count": 2
     }
   ],
