@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-02",
+  "generated_at": "2026-12-03",
   "top_pages": [
     {
       "page": "/",
-      "views": 69
+      "views": 59
     },
     {
       "page": "/judgments/plj-2012-lahore-326-possession-can-not-be-restored-through-illegal-dispossession",
@@ -11,38 +11,14 @@
     },
     {
       "page": "/topics/civil-law",
-      "views": 17
+      "views": 16
     },
     {
       "page": "/study-guides",
-      "views": 9
-    },
-    {
-      "page": "/articles",
-      "views": 6
-    },
-    {
-      "page": "/judgments/plj-2014-consent-of-wali-is-not-mandatory-for-nikah",
-      "views": 6
-    },
-    {
-      "page": "/judgments/the-industrial-and-commercial-employment-standing-orders-ordinance-1968",
-      "views": 6
-    },
-    {
-      "page": "/topics/criminal-law",
-      "views": 6
-    },
-    {
-      "page": "/topics/labour-service",
-      "views": 6
+      "views": 7
     },
     {
       "page": "/judgments/426-2019-spl-cus-ref-a-united-refrigeration-industires-ltd-applicant-v-s-director-d-i-i-fb",
-      "views": 5
-    },
-    {
-      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
       "views": 5
     },
     {
@@ -50,23 +26,43 @@
       "views": 5
     },
     {
-      "page": "/courts/federal-shariat-court",
+      "page": "/topics/criminal-law",
+      "views": 5
+    },
+    {
+      "page": "/topics/labour-service",
+      "views": 5
+    },
+    {
+      "page": "/articles",
       "views": 4
     },
     {
-      "page": "/judgments/clc-2021-985",
+      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
       "views": 4
     },
     {
-      "page": "/judgments/plc-c-s-2024-65",
+      "page": "/judgments/plj-2023-lahore-528-every-co-sharer-is-owner-in-each-and-every-inch-of-joint-pro",
       "views": 4
+    },
+    {
+      "page": "/judgments/the-cattle-trespass-act-1871",
+      "views": 4
+    },
+    {
+      "page": "/judgments/the-industrial-and-commercial-employment-standing-orders-ordinance-1968",
+      "views": 4
+    },
+    {
+      "page": "/about",
+      "views": 3
+    },
+    {
+      "page": "/browse",
+      "views": 3
     }
   ],
   "top_searches": [
-    {
-      "value": "17",
-      "count": 3
-    },
     {
       "value": "Bhadur",
       "count": 3
@@ -89,10 +85,6 @@
     },
     {
       "value": "1304/25",
-      "count": 2
-    },
-    {
-      "value": "17/22",
       "count": 2
     },
     {
@@ -121,6 +113,14 @@
     },
     {
       "value": "NLR",
+      "count": 2
+    },
+    {
+      "value": "Shahbaz",
+      "count": 2
+    },
+    {
+      "value": "Shahbaz Latif",
       "count": 2
     }
   ],
