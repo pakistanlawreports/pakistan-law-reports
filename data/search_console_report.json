@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -21,13 +21,6 @@
       "impressions": 3,
       "ctr": 0,
       "position": 70
-    },
-    {
-      "query": "pakistan law website",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 94
     },
     {
       "query": "pakistanlawsite",
@@ -76,9 +69,9 @@
     {
       "page": "https://www.pakistanlawreports.com/",
       "clicks": 2,
-      "impressions": 27,
-      "ctr": 7.41,
-      "position": 40.1
+      "impressions": 24,
+      "ctr": 8.33,
+      "position": 40.6
     },
     {
       "page": "https://pakistanlawreports.com/about",
@@ -130,25 +123,11 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/3465-2022-const-p-tahir-hussain-petitioner-v-s-dg-sbca-and-others-respondent",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/4-2017-suit-habib-metropolitan-bank-plaintiff-v-s-m-s-dagra-textile-pvt-ltd-others-defenda",
       "clicks": 1,
       "impressions": 2,
       "ctr": 50.0,
       "position": 3
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/426-2019-spl-cus-ref-a-united-refrigeration-industires-ltd-applicant-v-s-director-d-i-i-fb",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 5
     },
     {
       "page": "https://pakistanlawreports.com/judgments/462-2013-suit-sajid-ali-qureshi-plaintiff-v-s-v-s-saleem-dawood-defendant",
@@ -170,6 +149,20 @@
       "impressions": 2,
       "ctr": 50.0,
       "position": 1.5
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/clc-2025-1898",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/pcrlj-2024-772",
+      "clicks": 1,
+      "impressions": 6,
+      "ctr": 16.67,
+      "position": 9.3
     }
   ]
 }
