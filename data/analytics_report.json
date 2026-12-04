@@ -1,32 +1,16 @@
 {
-  "generated_at": "2026-12-03",
+  "generated_at": "2026-12-04",
   "top_pages": [
     {
       "page": "/",
-      "views": 59
+      "views": 43
     },
     {
       "page": "/judgments/plj-2012-lahore-326-possession-can-not-be-restored-through-illegal-dispossession",
-      "views": 23
+      "views": 6
     },
     {
       "page": "/topics/civil-law",
-      "views": 16
-    },
-    {
-      "page": "/study-guides",
-      "views": 7
-    },
-    {
-      "page": "/judgments/426-2019-spl-cus-ref-a-united-refrigeration-industires-ltd-applicant-v-s-director-d-i-i-fb",
-      "views": 5
-    },
-    {
-      "page": "/judgments/plj-2012-lahore-111-revision-in-case-of-partition-suit",
-      "views": 5
-    },
-    {
-      "page": "/topics/criminal-law",
       "views": 5
     },
     {
@@ -38,10 +22,6 @@
       "views": 4
     },
     {
-      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
-      "views": 4
-    },
-    {
       "page": "/judgments/plj-2023-lahore-528-every-co-sharer-is-owner-in-each-and-every-inch-of-joint-pro",
       "views": 4
     },
@@ -50,15 +30,35 @@
       "views": 4
     },
     {
-      "page": "/judgments/the-industrial-and-commercial-employment-standing-orders-ordinance-1968",
+      "page": "/topics/criminal-law",
       "views": 4
     },
     {
-      "page": "/about",
+      "page": "/browse",
       "views": 3
     },
     {
-      "page": "/browse",
+      "page": "/judgments/2026-shc-khi-1393",
+      "views": 3
+    },
+    {
+      "page": "/judgments/clc-2012-254",
+      "views": 3
+    },
+    {
+      "page": "/judgments/mld-2023-766",
+      "views": 3
+    },
+    {
+      "page": "/judgments/pld-2015-balochistan-135",
+      "views": 3
+    },
+    {
+      "page": "/judgments/plj-2011-re-investigation-could-not-be-debarred-after-submission-of-challan",
+      "views": 3
+    },
+    {
+      "page": "/judgments/plj-2022-cr-c-note-154-domestic-violence-prevention-and-protection-act-2013-expl",
       "views": 3
     }
   ],
@@ -69,14 +69,6 @@
     },
     {
       "value": "NLR 1991",
-      "count": 3
-    },
-    {
-      "value": "Review",
-      "count": 3
-    },
-    {
-      "value": "Review 2022 CLC 965 Balochistan High Court",
       "count": 3
     },
     {
@@ -116,11 +108,19 @@
       "count": 2
     },
     {
+      "value": "Review",
+      "count": 2
+    },
+    {
       "value": "Shahbaz",
       "count": 2
     },
     {
       "value": "Shahbaz Latif",
+      "count": 2
+    },
+    {
+      "value": "Shahbaz Latif Versus",
       "count": 2
     }
   ],
