@@ -1,21 +1,9 @@
 {
-  "generated_at": "2026-12-04",
+  "generated_at": "2026-12-05",
   "top_pages": [
     {
       "page": "/",
-      "views": 43
-    },
-    {
-      "page": "/judgments/plj-2012-lahore-326-possession-can-not-be-restored-through-illegal-dispossession",
-      "views": 6
-    },
-    {
-      "page": "/topics/civil-law",
-      "views": 5
-    },
-    {
-      "page": "/topics/labour-service",
-      "views": 5
+      "views": 33
     },
     {
       "page": "/articles",
@@ -26,23 +14,7 @@
       "views": 4
     },
     {
-      "page": "/judgments/the-cattle-trespass-act-1871",
-      "views": 4
-    },
-    {
-      "page": "/topics/criminal-law",
-      "views": 4
-    },
-    {
-      "page": "/browse",
-      "views": 3
-    },
-    {
       "page": "/judgments/2026-shc-khi-1393",
-      "views": 3
-    },
-    {
-      "page": "/judgments/clc-2012-254",
       "views": 3
     },
     {
@@ -58,8 +30,36 @@
       "views": 3
     },
     {
-      "page": "/judgments/plj-2022-cr-c-note-154-domestic-violence-prevention-and-protection-act-2013-expl",
+      "page": "/judgments/the-cattle-trespass-act-1871",
       "views": 3
+    },
+    {
+      "page": "/lawyers",
+      "views": 3
+    },
+    {
+      "page": "/legal-texts",
+      "views": 3
+    },
+    {
+      "page": "/study-guides",
+      "views": 3
+    },
+    {
+      "page": "/topics/civil-law",
+      "views": 3
+    },
+    {
+      "page": "/topics/labour-service",
+      "views": 3
+    },
+    {
+      "page": "/whats-new",
+      "views": 3
+    },
+    {
+      "page": "/about",
+      "views": 2
     }
   ],
   "top_searches": [
