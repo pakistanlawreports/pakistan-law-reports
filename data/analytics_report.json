@@ -1,40 +1,20 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "top_pages": [
     {
       "page": "/",
-      "views": 33
+      "views": 17
     },
     {
       "page": "/articles",
-      "views": 4
-    },
-    {
-      "page": "/judgments/plj-2023-lahore-528-every-co-sharer-is-owner-in-each-and-every-inch-of-joint-pro",
-      "views": 4
+      "views": 3
     },
     {
       "page": "/judgments/2026-shc-khi-1393",
       "views": 3
     },
     {
-      "page": "/judgments/mld-2023-766",
-      "views": 3
-    },
-    {
-      "page": "/judgments/pld-2015-balochistan-135",
-      "views": 3
-    },
-    {
-      "page": "/judgments/plj-2011-re-investigation-could-not-be-debarred-after-submission-of-challan",
-      "views": 3
-    },
-    {
       "page": "/judgments/the-cattle-trespass-act-1871",
-      "views": 3
-    },
-    {
-      "page": "/lawyers",
       "views": 3
     },
     {
@@ -46,19 +26,39 @@
       "views": 3
     },
     {
-      "page": "/topics/civil-law",
-      "views": 3
-    },
-    {
       "page": "/topics/labour-service",
       "views": 3
     },
     {
-      "page": "/whats-new",
-      "views": 3
+      "page": "/case-highlights",
+      "views": 2
     },
     {
-      "page": "/about",
+      "page": "/case-highlights/plj-1997-tr-c-labour-171-re-examination-in-grievance-petition",
+      "views": 2
+    },
+    {
+      "page": "/case-highlights/ylr-1632-importance-of-column-18-in-case-of-divorce",
+      "views": 2
+    },
+    {
+      "page": "/courts/islamabad-high-court",
+      "views": 2
+    },
+    {
+      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
+      "views": 2
+    },
+    {
+      "page": "/judgments/plc-c-s-2011-548",
+      "views": 2
+    },
+    {
+      "page": "/judgments/pld-2004-lahore-199-mumtaz-qadri-case-judgment-by-supreme-court-of-pakistan",
+      "views": 2
+    },
+    {
+      "page": "/judgments/pld-2015-balochistan-135",
       "views": 2
     }
   ],
@@ -72,18 +72,6 @@
       "count": 3
     },
     {
-      "value": "122",
-      "count": 2
-    },
-    {
-      "value": "1304/25",
-      "count": 2
-    },
-    {
-      "value": "2709/2025-2520",
-      "count": 2
-    },
-    {
       "value": "302",
       "count": 2
     },
@@ -92,23 +80,11 @@
       "count": 2
     },
     {
-      "value": "73",
-      "count": 2
-    },
-    {
-      "value": "73/01/2026",
-      "count": 2
-    },
-    {
       "value": "Bhadur 's the",
       "count": 2
     },
     {
       "value": "NLR",
-      "count": 2
-    },
-    {
-      "value": "Review",
       "count": 2
     },
     {
@@ -122,6 +98,30 @@
     {
       "value": "Shahbaz Latif Versus",
       "count": 2
+    },
+    {
+      "value": "Shahbaz Latif Versus DIG",
+      "count": 2
+    },
+    {
+      "value": "161",
+      "count": 1
+    },
+    {
+      "value": "2017 NLR 1",
+      "count": 1
+    },
+    {
+      "value": "302 30",
+      "count": 1
+    },
+    {
+      "value": "302 300",
+      "count": 1
+    },
+    {
+      "value": "302 300 pp",
+      "count": 1
     }
   ],
   "top_find_cases_topics": []
