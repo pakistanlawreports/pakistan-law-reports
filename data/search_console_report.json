@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05",
+  "generated_at": "2026-12-06",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -59,20 +59,6 @@
     }
   ],
   "top_pages_by_search": [
-    {
-      "page": "https://pakistanlawreports.com/judgments/plj-2021-lahore-605-after-death-of-mother-maternal-grandmother-has-preferential",
-      "clicks": 2,
-      "impressions": 4,
-      "ctr": 50.0,
-      "position": 1
-    },
-    {
-      "page": "https://www.pakistanlawreports.com/",
-      "clicks": 2,
-      "impressions": 23,
-      "ctr": 8.7,
-      "position": 38.7
-    },
     {
       "page": "https://pakistanlawreports.com/about",
       "clicks": 1,
@@ -163,6 +149,20 @@
       "impressions": 6,
       "ctr": 16.67,
       "position": 9.3
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/pcrlj-2025-1178",
+      "clicks": 1,
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 4.8
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plc-c-s-2018-99",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
     }
   ]
 }
