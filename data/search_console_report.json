@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -61,13 +61,6 @@
   "top_pages_by_search": [
     {
       "page": "https://pakistanlawreports.com/about",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 1
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/1004-2025-cr-bail-javaid-s-o-mehmood-applicant-v-s-the-state-respondent",
       "clicks": 1,
       "impressions": 2,
       "ctr": 50.0,
@@ -158,10 +151,17 @@
       "position": 4.8
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/plc-c-s-2018-99",
+      "page": "https://pakistanlawreports.com/judgments/plcs-2026-121",
       "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
+      "impressions": 2,
+      "ctr": 50.0,
+      "position": 1.5
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/pld-2010-quetta-58",
+      "clicks": 1,
+      "impressions": 2,
+      "ctr": 50.0,
       "position": 1
     }
   ]
