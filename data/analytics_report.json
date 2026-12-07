@@ -1,128 +1,55 @@
 {
-  "generated_at": "2026-12-06",
+  "generated_at": "2026-12-07",
   "top_pages": [
     {
-      "page": "/",
-      "views": 17
+      "page": "/about",
+      "views": 1
     },
     {
       "page": "/articles",
-      "views": 3
+      "views": 1
     },
     {
-      "page": "/judgments/2026-shc-khi-1393",
-      "views": 3
+      "page": "/articles/can-a-landlord-evict-a-tenant-to-use-a-shop-or-house-personally",
+      "views": 1
     },
     {
-      "page": "/judgments/the-cattle-trespass-act-1871",
-      "views": 3
+      "page": "/articles/murder-convictions-in-land-disputes-can-appeals-courts-overturn-or-reduce-them",
+      "views": 1
+    },
+    {
+      "page": "/articles/what-happens-when-a-bank-sues-a-borrower-and-guarantors-over-an-unpaid-loan",
+      "views": 1
+    },
+    {
+      "page": "/contact",
+      "views": 1
     },
     {
       "page": "/legal-texts",
-      "views": 3
+      "views": 1
     },
     {
       "page": "/study-guides",
-      "views": 3
+      "views": 1
     },
     {
-      "page": "/topics/labour-service",
-      "views": 3
+      "page": "/topics/banking-corporate",
+      "views": 1
     },
     {
-      "page": "/case-highlights",
-      "views": 2
+      "page": "/topics/company-law",
+      "views": 1
     },
     {
-      "page": "/case-highlights/plj-1997-tr-c-labour-171-re-examination-in-grievance-petition",
-      "views": 2
+      "page": "/topics/succession-inheritance",
+      "views": 1
     },
     {
-      "page": "/case-highlights/ylr-1632-importance-of-column-18-in-case-of-divorce",
-      "views": 2
-    },
-    {
-      "page": "/courts/islamabad-high-court",
-      "views": 2
-    },
-    {
-      "page": "/judgments/code-of-criminal-procedure-1898-bare-act",
-      "views": 2
-    },
-    {
-      "page": "/judgments/plc-c-s-2011-548",
-      "views": 2
-    },
-    {
-      "page": "/judgments/pld-2004-lahore-199-mumtaz-qadri-case-judgment-by-supreme-court-of-pakistan",
-      "views": 2
-    },
-    {
-      "page": "/judgments/pld-2015-balochistan-135",
-      "views": 2
+      "page": "/whats-new",
+      "views": 1
     }
   ],
-  "top_searches": [
-    {
-      "value": "Bhadur",
-      "count": 3
-    },
-    {
-      "value": "NLR 1991",
-      "count": 3
-    },
-    {
-      "value": "302",
-      "count": 2
-    },
-    {
-      "value": "302 300 ppc",
-      "count": 2
-    },
-    {
-      "value": "Bhadur 's the",
-      "count": 2
-    },
-    {
-      "value": "NLR",
-      "count": 2
-    },
-    {
-      "value": "Shahbaz",
-      "count": 2
-    },
-    {
-      "value": "Shahbaz Latif",
-      "count": 2
-    },
-    {
-      "value": "Shahbaz Latif Versus",
-      "count": 2
-    },
-    {
-      "value": "Shahbaz Latif Versus DIG",
-      "count": 2
-    },
-    {
-      "value": "161",
-      "count": 1
-    },
-    {
-      "value": "2017 NLR 1",
-      "count": 1
-    },
-    {
-      "value": "302 30",
-      "count": 1
-    },
-    {
-      "value": "302 300",
-      "count": 1
-    },
-    {
-      "value": "302 300 pp",
-      "count": 1
-    }
-  ],
+  "top_searches": [],
   "top_find_cases_topics": []
 }
