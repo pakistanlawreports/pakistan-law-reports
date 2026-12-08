@@ -1,6 +1,22 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "top_pages": [
+    {
+      "page": "/",
+      "views": 13
+    },
+    {
+      "page": "/judgments/mld-2012-1856",
+      "views": 3
+    },
+    {
+      "page": "/whats-new",
+      "views": 3
+    },
+    {
+      "page": "/study-guides",
+      "views": 2
+    },
     {
       "page": "/about",
       "views": 1
@@ -26,30 +42,83 @@
       "views": 1
     },
     {
-      "page": "/legal-texts",
+      "page": "/judgments/clc-2010-1496",
       "views": 1
     },
     {
-      "page": "/study-guides",
+      "page": "/judgments/clc-2023-752",
       "views": 1
     },
     {
-      "page": "/topics/banking-corporate",
+      "page": "/judgments/cld-2012-802",
       "views": 1
     },
     {
-      "page": "/topics/company-law",
+      "page": "/judgments/constitution-of-pakistan-fundamental-rights",
       "views": 1
     },
     {
-      "page": "/topics/succession-inheritance",
-      "views": 1
-    },
-    {
-      "page": "/whats-new",
+      "page": "/judgments/judgment-related-with-offense-of-qazaf",
       "views": 1
     }
   ],
-  "top_searches": [],
+  "top_searches": [
+    {
+      "value": "c",
+      "count": 3
+    },
+    {
+      "value": "cyber",
+      "count": 3
+    },
+    {
+      "value": "cyber c",
+      "count": 2
+    },
+    {
+      "value": "201",
+      "count": 1
+    },
+    {
+      "value": "2016 scmr",
+      "count": 1
+    },
+    {
+      "value": "2016 scmr 1233",
+      "count": 1
+    },
+    {
+      "value": "2016 scmr 1244",
+      "count": 1
+    },
+    {
+      "value": "2016scmr",
+      "count": 1
+    },
+    {
+      "value": "2016scmr 1233",
+      "count": 1
+    },
+    {
+      "value": "A",
+      "count": 1
+    },
+    {
+      "value": "Scmr",
+      "count": 1
+    },
+    {
+      "value": "cy",
+      "count": 1
+    },
+    {
+      "value": "cyber cri",
+      "count": 1
+    },
+    {
+      "value": "cyber crime",
+      "count": 1
+    }
+  ],
   "top_find_cases_topics": []
 }
