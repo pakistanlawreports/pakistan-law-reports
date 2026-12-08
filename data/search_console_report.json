@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-08",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -18,9 +18,9 @@
     {
       "query": "pakistan law site",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 2,
       "ctr": 0,
-      "position": 70
+      "position": 68.5
     },
     {
       "query": "pakistanlawsite",
@@ -39,9 +39,9 @@
     {
       "query": "paklawsite",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 69.5
+      "position": 70
     },
     {
       "query": "summarize",
@@ -139,9 +139,9 @@
     {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2024-772",
       "clicks": 1,
-      "impressions": 6,
-      "ctr": 16.67,
-      "position": 9.3
+      "impressions": 5,
+      "ctr": 20.0,
+      "position": 9.4
     },
     {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2025-1178",
