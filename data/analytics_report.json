@@ -1,17 +1,41 @@
 {
-  "generated_at": "2026-12-08",
+  "generated_at": "2026-12-09",
   "top_pages": [
     {
       "page": "/",
-      "views": 13
+      "views": 22
     },
     {
       "page": "/judgments/mld-2012-1856",
       "views": 3
     },
     {
+      "page": "/judgments/plc-2024-1079",
+      "views": 3
+    },
+    {
       "page": "/whats-new",
       "views": 3
+    },
+    {
+      "page": "/judgments/plc-c-s-2011-548",
+      "views": 2
+    },
+    {
+      "page": "/judgments/plc-c-s-2015-788",
+      "views": 2
+    },
+    {
+      "page": "/judgments/plj-2012-sc-180-succession-of-tenant",
+      "views": 2
+    },
+    {
+      "page": "/judgments/plj-2020-lahore-386-non-production-of-second-marginal-witness",
+      "views": 2
+    },
+    {
+      "page": "/judgments/ylr-2010-1946",
+      "views": 2
     },
     {
       "page": "/study-guides",
@@ -35,30 +59,6 @@
     },
     {
       "page": "/articles/what-happens-when-a-bank-sues-a-borrower-and-guarantors-over-an-unpaid-loan",
-      "views": 1
-    },
-    {
-      "page": "/contact",
-      "views": 1
-    },
-    {
-      "page": "/judgments/clc-2010-1496",
-      "views": 1
-    },
-    {
-      "page": "/judgments/clc-2023-752",
-      "views": 1
-    },
-    {
-      "page": "/judgments/cld-2012-802",
-      "views": 1
-    },
-    {
-      "page": "/judgments/constitution-of-pakistan-fundamental-rights",
-      "views": 1
-    },
-    {
-      "page": "/judgments/judgment-related-with-offense-of-qazaf",
       "views": 1
     }
   ],
@@ -117,6 +117,10 @@
     },
     {
       "value": "cyber crime",
+      "count": 1
+    },
+    {
+      "value": "rent case filed against",
       "count": 1
     }
   ],
