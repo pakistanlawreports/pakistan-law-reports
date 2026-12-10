@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-10",
   "top_pages": [
     {
       "page": "/",
-      "views": 22
+      "views": 29
     },
     {
       "page": "/judgments/mld-2012-1856",
@@ -18,11 +18,19 @@
       "views": 3
     },
     {
+      "page": "/case-highlights/clc-2015-1719",
+      "views": 2
+    },
+    {
       "page": "/judgments/plc-c-s-2011-548",
       "views": 2
     },
     {
       "page": "/judgments/plc-c-s-2015-788",
+      "views": 2
+    },
+    {
+      "page": "/judgments/pld-2015-balochistan-132",
       "views": 2
     },
     {
@@ -34,6 +42,10 @@
       "views": 2
     },
     {
+      "page": "/judgments/scmr-1718-that-the-real-and-effective-law-in-mumtaz-qadri-case-judgment",
+      "views": 2
+    },
+    {
       "page": "/judgments/ylr-2010-1946",
       "views": 2
     },
@@ -42,23 +54,11 @@
       "views": 2
     },
     {
-      "page": "/about",
+      "page": "/case-highlights",
       "views": 1
     },
     {
-      "page": "/articles",
-      "views": 1
-    },
-    {
-      "page": "/articles/can-a-landlord-evict-a-tenant-to-use-a-shop-or-house-personally",
-      "views": 1
-    },
-    {
-      "page": "/articles/murder-convictions-in-land-disputes-can-appeals-courts-overturn-or-reduce-them",
-      "views": 1
-    },
-    {
-      "page": "/articles/what-happens-when-a-bank-sues-a-borrower-and-guarantors-over-an-unpaid-loan",
+      "page": "/judgments/clc-2010-1496",
       "views": 1
     }
   ],
