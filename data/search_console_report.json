@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09",
+  "generated_at": "2026-12-11",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -25,9 +25,9 @@
     {
       "query": "pakistanlawsite",
       "clicks": 0,
-      "impressions": 2,
+      "impressions": 1,
       "ctr": 0,
-      "position": 67.5
+      "position": 66
     },
     {
       "query": "paklaw site",
@@ -81,13 +81,6 @@
       "position": 14
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/2710-2017-suit-iran-central-iron-ore-company-plaintiff-v-s-pkistan-steel-mills-corporation",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 4
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/3427-2017-const-p-jan-muhammad-petitioner-v-s-province-of-sindh-and-others-respondent",
       "clicks": 1,
       "impressions": 1,
@@ -99,13 +92,6 @@
       "clicks": 1,
       "impressions": 2,
       "ctr": 50.0,
-      "position": 3
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/462-2013-suit-sajid-ali-qureshi-plaintiff-v-s-v-s-saleem-dawood-defendant",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
       "position": 3
     },
     {
@@ -159,6 +145,20 @@
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2012-lahore-89-can-trial-court-recall-its-own-order",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plj-2013-thumb-impression-and-impersonation-case-law",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
       "clicks": 1,
       "impressions": 1,
       "ctr": 100,
