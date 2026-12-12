@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10",
+  "generated_at": "2026-12-12",
   "top_pages": [
     {
       "page": "/",
-      "views": 29
+      "views": 33
     },
     {
       "page": "/judgments/mld-2012-1856",
@@ -14,15 +14,15 @@
       "views": 3
     },
     {
-      "page": "/whats-new",
+      "page": "/judgments/plc-c-s-2011-548",
+      "views": 3
+    },
+    {
+      "page": "/judgments/plj-2023-bail-granted-in-17-22-emigration-ordinance-case",
       "views": 3
     },
     {
       "page": "/case-highlights/clc-2015-1719",
-      "views": 2
-    },
-    {
-      "page": "/judgments/plc-c-s-2011-548",
       "views": 2
     },
     {
@@ -50,7 +50,7 @@
       "views": 2
     },
     {
-      "page": "/study-guides",
+      "page": "/whats-new",
       "views": 2
     },
     {
@@ -58,7 +58,7 @@
       "views": 1
     },
     {
-      "page": "/judgments/clc-2010-1496",
+      "page": "/courts/lahore-high-court-rawalpindi-bench",
       "views": 1
     }
   ],
@@ -104,23 +104,23 @@
       "count": 1
     },
     {
-      "value": "Scmr",
+      "value": "CR.",
       "count": 1
     },
     {
-      "value": "cy",
+      "value": "CR.M",
       "count": 1
     },
     {
-      "value": "cyber cri",
+      "value": "CR.M nO.",
       "count": 1
     },
     {
-      "value": "cyber crime",
+      "value": "CR.M nO.716",
       "count": 1
     },
     {
-      "value": "rent case filed against",
+      "value": "CR.M nO.716/",
       "count": 1
     }
   ],
