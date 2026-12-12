@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11",
+  "generated_at": "2026-12-12",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -59,6 +59,13 @@
     }
   ],
   "top_pages_by_search": [
+    {
+      "page": "https://pakistanlawreports.com/judgments/plc-2024-1079",
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 28.57,
+      "position": 3.6
+    },
     {
       "page": "https://pakistanlawreports.com/judgments/219-2023-criminal-miscelleneous-mazhar-hussain-kalwar-applicant-v-s-muhammad-qasim-soomro",
       "clicks": 1,
@@ -135,13 +142,6 @@
       "impressions": 2,
       "ctr": 50.0,
       "position": 1.5
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/pld-2010-quetta-58",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2012-lahore-89-can-trial-court-recall-its-own-order",
