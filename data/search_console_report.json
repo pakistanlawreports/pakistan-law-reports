@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "top_queries": [
     {
       "query": "law site pakistan",
@@ -88,13 +88,6 @@
       "position": 14
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/3427-2017-const-p-jan-muhammad-petitioner-v-s-province-of-sindh-and-others-respondent",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/4-2017-suit-habib-metropolitan-bank-plaintiff-v-s-m-s-dagra-textile-pvt-ltd-others-defenda",
       "clicks": 1,
       "impressions": 2,
@@ -132,9 +125,9 @@
     {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2025-1178",
       "clicks": 1,
-      "impressions": 5,
-      "ctr": 20.0,
-      "position": 4.8
+      "impressions": 4,
+      "ctr": 25.0,
+      "position": 5.8
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plcs-2026-121",
@@ -159,6 +152,13 @@
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/ylr-2018-note-280",
       "clicks": 1,
       "impressions": 1,
       "ctr": 100,
