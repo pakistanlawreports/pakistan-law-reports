@@ -1,9 +1,17 @@
 {
-  "generated_at": "2026-12-12",
+  "generated_at": "2026-12-13",
   "top_pages": [
     {
       "page": "/",
-      "views": 36
+      "views": 40
+    },
+    {
+      "page": "/judgments/plj-2000-relationship-between-principal-and-agent",
+      "views": 5
+    },
+    {
+      "page": "/judgments/plc-2024-1079",
+      "views": 4
     },
     {
       "page": "/judgments/mld-2012-1856",
@@ -14,15 +22,15 @@
       "views": 3
     },
     {
-      "page": "/judgments/plc-2024-1079",
-      "views": 3
-    },
-    {
       "page": "/judgments/plc-c-s-2011-548",
       "views": 3
     },
     {
       "page": "/judgments/plj-2023-bail-granted-in-17-22-emigration-ordinance-case",
+      "views": 3
+    },
+    {
+      "page": "/lawyers",
       "views": 3
     },
     {
@@ -46,19 +54,11 @@
       "views": 2
     },
     {
-      "page": "/judgments/plj-2000-relationship-between-principal-and-agent",
-      "views": 2
-    },
-    {
       "page": "/judgments/plj-2012-sc-180-succession-of-tenant",
       "views": 2
     },
     {
-      "page": "/judgments/plj-2020-lahore-386-non-production-of-second-marginal-witness",
-      "views": 2
-    },
-    {
-      "page": "/judgments/scmr-1718-that-the-real-and-effective-law-in-mumtaz-qadri-case-judgment",
+      "page": "/judgments/plj-2012-sc-64-misuse-of-authority-by-a-higher-official",
       "views": 2
     }
   ],
