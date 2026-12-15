@@ -1,48 +1,6 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-15",
   "top_queries": [
-    {
-      "query": "law site pakistan",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 71
-    },
-    {
-      "query": "pak law site",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 69
-    },
-    {
-      "query": "pakistan law site",
-      "clicks": 0,
-      "impressions": 2,
-      "ctr": 0,
-      "position": 68.5
-    },
-    {
-      "query": "pakistanlawsite",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 66
-    },
-    {
-      "query": "paklaw site",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 88
-    },
-    {
-      "query": "paklawsite",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 70
-    },
     {
       "query": "summarize",
       "clicks": 0,
@@ -109,13 +67,6 @@
       "position": 1.5
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/clc-2025-1898",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2024-772",
       "clicks": 1,
       "impressions": 2,
@@ -163,6 +114,13 @@
       "impressions": 1,
       "ctr": 100,
       "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
     }
   ]
 }
