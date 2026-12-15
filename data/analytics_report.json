@@ -1,16 +1,32 @@
 {
-  "generated_at": "2026-12-13",
+  "generated_at": "2026-12-15",
   "top_pages": [
     {
       "page": "/",
-      "views": 40
+      "views": 45
+    },
+    {
+      "page": "/judgments/mld-2025-907",
+      "views": 5
     },
     {
       "page": "/judgments/plj-2000-relationship-between-principal-and-agent",
       "views": 5
     },
     {
+      "page": "/judgments/plj-2020-post-arrest-bail-in-17-22-emigration-ordinance-offense",
+      "views": 5
+    },
+    {
       "page": "/judgments/plc-2024-1079",
+      "views": 4
+    },
+    {
+      "page": "/judgments/plj-2023-bail-granted-in-17-22-emigration-ordinance-case",
+      "views": 4
+    },
+    {
+      "page": "/judgments/the-contract-act-1872-of-pakistan",
       "views": 4
     },
     {
@@ -26,10 +42,6 @@
       "views": 3
     },
     {
-      "page": "/judgments/plj-2023-bail-granted-in-17-22-emigration-ordinance-case",
-      "views": 3
-    },
-    {
       "page": "/lawyers",
       "views": 3
     },
@@ -42,23 +54,11 @@
       "views": 2
     },
     {
+      "page": "/judgments/mld-2010-676",
+      "views": 2
+    },
+    {
       "page": "/judgments/mld-2013-1083",
-      "views": 2
-    },
-    {
-      "page": "/judgments/plc-c-s-2015-788",
-      "views": 2
-    },
-    {
-      "page": "/judgments/pld-2015-balochistan-132",
-      "views": 2
-    },
-    {
-      "page": "/judgments/plj-2012-sc-180-succession-of-tenant",
-      "views": 2
-    },
-    {
-      "page": "/judgments/plj-2012-sc-64-misuse-of-authority-by-a-higher-official",
       "views": 2
     }
   ],
@@ -68,8 +68,16 @@
       "count": 3
     },
     {
+      "value": "contempt of court",
+      "count": 3
+    },
+    {
       "value": "cyber",
       "count": 3
+    },
+    {
+      "value": "contempt",
+      "count": 2
     },
     {
       "value": "cyber c",
@@ -113,14 +121,6 @@
     },
     {
       "value": "CR.M nO.",
-      "count": 1
-    },
-    {
-      "value": "CR.M nO.716",
-      "count": 1
-    },
-    {
-      "value": "CR.M nO.716/",
       "count": 1
     }
   ],
