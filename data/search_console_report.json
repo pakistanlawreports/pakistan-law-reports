@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "top_queries": [
     {
       "query": "summarize",
@@ -95,13 +95,6 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/plj-2013-thumb-impression-and-impersonation-case-law",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
       "clicks": 1,
       "impressions": 1,
@@ -121,6 +114,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 4
+    },
+    {
+      "page": "https://pakistanlawreports.com/courts/sindh-high-court",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     }
   ]
 }
