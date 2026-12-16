@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-15",
+  "generated_at": "2026-12-16",
   "top_pages": [
     {
       "page": "/",
-      "views": 45
+      "views": 51
     },
     {
       "page": "/judgments/mld-2025-907",
@@ -18,11 +18,15 @@
       "views": 5
     },
     {
-      "page": "/judgments/plc-2024-1079",
-      "views": 4
+      "page": "/judgments/plj-2023-bail-granted-in-17-22-emigration-ordinance-case",
+      "views": 5
     },
     {
-      "page": "/judgments/plj-2023-bail-granted-in-17-22-emigration-ordinance-case",
+      "page": "/whats-new",
+      "views": 5
+    },
+    {
+      "page": "/judgments/plc-2024-1079",
       "views": 4
     },
     {
@@ -50,15 +54,11 @@
       "views": 3
     },
     {
+      "page": "/case-highlights",
+      "views": 2
+    },
+    {
       "page": "/case-highlights/clc-2015-1719",
-      "views": 2
-    },
-    {
-      "page": "/judgments/mld-2010-676",
-      "views": 2
-    },
-    {
-      "page": "/judgments/mld-2013-1083",
       "views": 2
     }
   ],
@@ -76,11 +76,23 @@
       "count": 3
     },
     {
+      "value": "Eighth schedule clause 81 of sales tax act 1990",
+      "count": 2
+    },
+    {
+      "value": "clause 81 of sales tax act 1990",
+      "count": 2
+    },
+    {
       "value": "contempt",
       "count": 2
     },
     {
       "value": "cyber c",
+      "count": 2
+    },
+    {
+      "value": "sales tax",
       "count": 2
     },
     {
@@ -109,18 +121,6 @@
     },
     {
       "value": "A",
-      "count": 1
-    },
-    {
-      "value": "CR.",
-      "count": 1
-    },
-    {
-      "value": "CR.M",
-      "count": 1
-    },
-    {
-      "value": "CR.M nO.",
       "count": 1
     }
   ],
