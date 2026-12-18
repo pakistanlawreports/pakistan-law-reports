@@ -1,13 +1,6 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "top_queries": [
-    {
-      "query": "summarize",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
-    },
     {
       "query": "yes please",
       "clicks": 0,
@@ -83,9 +76,9 @@
     {
       "page": "https://pakistanlawreports.com/judgments/plcs-2026-121",
       "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 1.5
+      "impressions": 1,
+      "ctr": 100,
+      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2012-lahore-89-can-trial-court-recall-its-own-order",
@@ -102,13 +95,6 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/ylr-2018-note-280",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
       "clicks": 0,
       "impressions": 1,
@@ -117,6 +103,13 @@
     },
     {
       "page": "https://pakistanlawreports.com/courts/sindh-high-court",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/0-2020-suit-damen-shipyards-gorinchem-b-v-plaintiff-v-s-the-ministry-of-maritime-affairs-a",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
