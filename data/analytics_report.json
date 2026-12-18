@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-17",
+  "generated_at": "2026-12-18",
   "top_pages": [
     {
       "page": "/",
-      "views": 58
-    },
-    {
-      "page": "/judgments/mld-2025-907",
-      "views": 5
+      "views": 61
     },
     {
       "page": "/judgments/plj-2000-relationship-between-principal-and-agent",
+      "views": 7
+    },
+    {
+      "page": "/judgments/mld-2025-907",
       "views": 5
     },
     {
@@ -42,6 +42,10 @@
       "views": 3
     },
     {
+      "page": "/judgments/pcrlj-2023-1681",
+      "views": 3
+    },
+    {
       "page": "/judgments/pcrlj-2023-655",
       "views": 3
     },
@@ -54,12 +58,8 @@
       "views": 3
     },
     {
-      "page": "/case-highlights",
-      "views": 2
-    },
-    {
-      "page": "/case-highlights/clc-2015-1719",
-      "views": 2
+      "page": "/topics/succession-inheritance",
+      "views": 3
     }
   ],
   "top_searches": [
