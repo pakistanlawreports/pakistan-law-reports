@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18",
+  "generated_at": "2026-12-19",
   "top_queries": [
     {
       "query": "yes please",
@@ -44,13 +44,6 @@
       "impressions": 2,
       "ctr": 50.0,
       "position": 3
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/599-2009-i-t-r-a-m-s-karachi-electric-supply-corporation-ltd-applicant-v-s-the-commissione",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/clc-2020-1507",
@@ -110,6 +103,13 @@
     },
     {
       "page": "https://pakistanlawreports.com/judgments/0-2020-suit-damen-shipyards-gorinchem-b-v-plaintiff-v-s-the-ministry-of-maritime-affairs-a",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/1310-2023-cr-bail-muhammad-zulqarnain-applicant-v-s-the-state-respondent",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
