@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "top_queries": [
     {
       "query": "yes please",
@@ -16,13 +16,6 @@
       "impressions": 7,
       "ctr": 28.57,
       "position": 3.6
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/219-2023-criminal-miscelleneous-mazhar-hussain-kalwar-applicant-v-s-muhammad-qasim-soomro",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/2276-2025-cr-bail-usman-s-o-samad-applicant-v-s-the-state-respondent",
@@ -53,25 +46,11 @@
       "position": 1.5
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/pcrlj-2024-772",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 10
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2025-1178",
       "clicks": 1,
       "impressions": 4,
       "ctr": 25.0,
       "position": 5.8
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/plcs-2026-121",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2012-lahore-89-can-trial-court-recall-its-own-order",
@@ -109,11 +88,32 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/1310-2023-cr-bail-muhammad-zulqarnain-applicant-v-s-the-state-respondent",
+      "page": "https://pakistanlawreports.com/judgments/159-2025-const-p-sajeel-ahmed-petitioner-v-s-mushtaque-ali-and-others-respondent",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/171-2025-criminal-miscelleneous-ali-asghar-shah-and-others-applicant-v-s-sho-ps-radhan-sta",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 7
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/203-2025-const-p-m-s-rab-razi-cotton-gining-petitioner-v-s-m-s-cotton-export-corporation-o",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/230-2026-cr-bail-muhammad-ishtiaque-another-applicant-v-s-the-state-respondent",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 5
     }
   ]
 }
