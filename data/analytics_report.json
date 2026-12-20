@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-19",
+  "generated_at": "2026-12-20",
   "top_pages": [
     {
       "page": "/",
-      "views": 68
+      "views": 74
     },
     {
       "page": "/judgments/plj-2000-relationship-between-principal-and-agent",
@@ -54,15 +54,19 @@
       "views": 3
     },
     {
-      "page": "/lawyers",
+      "page": "/judgments/plj-2025-quetta-174",
       "views": 3
     },
     {
-      "page": "/topics/criminal-law",
+      "page": "/judgments/ylr-2012-63",
       "views": 3
     }
   ],
   "top_searches": [
+    {
+      "value": "2005",
+      "count": 4
+    },
     {
       "value": "c",
       "count": 3
@@ -96,31 +100,27 @@
       "count": 2
     },
     {
-      "value": "201",
+      "value": "200",
       "count": 1
     },
     {
-      "value": "2016 scmr",
+      "value": "2005 C",
       "count": 1
     },
     {
-      "value": "2016 scmr 1233",
+      "value": "2005 C L.R",
       "count": 1
     },
     {
-      "value": "2016 scmr 1244",
+      "value": "2005 C.L.R",
       "count": 1
     },
     {
-      "value": "2016scmr",
+      "value": "2005 C.L.R.",
       "count": 1
     },
     {
-      "value": "2016scmr 1233",
-      "count": 1
-    },
-    {
-      "value": "A",
+      "value": "2005 C.L.R.61",
       "count": 1
     }
   ],
