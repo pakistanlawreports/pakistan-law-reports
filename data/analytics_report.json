@@ -1,13 +1,17 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "top_pages": [
     {
       "page": "/",
-      "views": 74
+      "views": 79
     },
     {
       "page": "/judgments/plj-2000-relationship-between-principal-and-agent",
       "views": 7
+    },
+    {
+      "page": "/judgments/the-contract-act-1872-of-pakistan",
+      "views": 6
     },
     {
       "page": "/judgments/mld-2025-907",
@@ -22,10 +26,6 @@
       "views": 5
     },
     {
-      "page": "/judgments/the-contract-act-1872-of-pakistan",
-      "views": 5
-    },
-    {
       "page": "/whats-new",
       "views": 5
     },
@@ -34,8 +34,20 @@
       "views": 4
     },
     {
+      "page": "/topics/criminal-law",
+      "views": 4
+    },
+    {
       "page": "/topics/family-law",
       "views": 4
+    },
+    {
+      "page": "/about",
+      "views": 3
+    },
+    {
+      "page": "/judgments/mld-2012-1805",
+      "views": 3
     },
     {
       "page": "/judgments/mld-2012-1856",
@@ -47,18 +59,6 @@
     },
     {
       "page": "/judgments/pcrlj-2023-655",
-      "views": 3
-    },
-    {
-      "page": "/judgments/plc-c-s-2011-548",
-      "views": 3
-    },
-    {
-      "page": "/judgments/plj-2025-quetta-174",
-      "views": 3
-    },
-    {
-      "page": "/judgments/ylr-2012-63",
       "views": 3
     }
   ],
