@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20",
+  "generated_at": "2026-12-21",
   "top_queries": [
     {
       "query": "yes please",
@@ -16,13 +16,6 @@
       "impressions": 7,
       "ctr": 28.57,
       "position": 3.6
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/2276-2025-cr-bail-usman-s-o-samad-applicant-v-s-the-state-respondent",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/2317-2019-const-p-m-s-islam-engineering-pvt-ltd-petitioner-v-s-fed-of-pakistan-and-others",
@@ -109,11 +102,18 @@
       "position": 4
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/230-2026-cr-bail-muhammad-ishtiaque-another-applicant-v-s-the-state-respondent",
+      "page": "https://pakistanlawreports.com/judgments/292-2016-criminal-appeal-bilal-hussain-s-o-muhammad-hanan-appellant-v-s-the-state-responde",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 5
+      "position": 6
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/333-2024-h-c-a-shamim-ahmed-siddiqui-appellant-v-s-karachi-metropolitan-corporation-and-ot",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 9
     }
   ]
 }
