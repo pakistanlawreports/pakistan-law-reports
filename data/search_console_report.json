@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22",
+  "generated_at": "2026-12-23",
   "top_queries": [
     {
       "query": "yes please",
@@ -16,13 +16,6 @@
       "impressions": 7,
       "ctr": 28.57,
       "position": 3.6
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/2317-2019-const-p-m-s-islam-engineering-pvt-ltd-petitioner-v-s-fed-of-pakistan-and-others",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 14
     },
     {
       "page": "https://pakistanlawreports.com/judgments/4-2017-suit-habib-metropolitan-bank-plaintiff-v-s-m-s-dagra-textile-pvt-ltd-others-defenda",
@@ -46,18 +39,18 @@
       "position": 5.8
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/plj-2012-lahore-89-can-trial-court-recall-its-own-order",
+      "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
       "clicks": 1,
       "impressions": 1,
       "ctr": 100,
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
-      "clicks": 1,
+      "page": "https://pakistanlawreports.com/",
+      "clicks": 0,
       "impressions": 1,
-      "ctr": 100,
-      "position": 1
+      "ctr": 0,
+      "position": 3
     },
     {
       "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
@@ -88,13 +81,6 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/171-2025-criminal-miscelleneous-ali-asghar-shah-and-others-applicant-v-s-sho-ps-radhan-sta",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 7
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/203-2025-const-p-m-s-rab-razi-cotton-gining-petitioner-v-s-m-s-cotton-export-corporation-o",
       "clicks": 0,
       "impressions": 1,
@@ -114,6 +100,20 @@
       "impressions": 1,
       "ctr": 0,
       "position": 2
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/37-2013-criminal-appeal-ali-nawaz-junejo-appellant-v-s-the-state-respondent",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/37-2024-judicial-companies-misc-shahbaz-garments-private-limited-and-others-petitioner-v-s",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
     }
   ]
 }
