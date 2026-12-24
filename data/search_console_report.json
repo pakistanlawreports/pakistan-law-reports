@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23",
+  "generated_at": "2026-12-24",
   "top_queries": [
     {
       "query": "yes please",
@@ -48,9 +48,9 @@
     {
       "page": "https://pakistanlawreports.com/",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 3,
       "ctr": 0,
-      "position": 3
+      "position": 7
     },
     {
       "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
@@ -62,19 +62,12 @@
     {
       "page": "https://pakistanlawreports.com/courts/sindh-high-court",
       "clicks": 0,
-      "impressions": 1,
+      "impressions": 2,
       "ctr": 0,
-      "position": 1
+      "position": 3.5
     },
     {
       "page": "https://pakistanlawreports.com/judgments/0-2020-suit-damen-shipyards-gorinchem-b-v-plaintiff-v-s-the-ministry-of-maritime-affairs-a",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/159-2025-const-p-sajeel-ahmed-petitioner-v-s-mushtaque-ali-and-others-respondent",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
@@ -110,6 +103,13 @@
     },
     {
       "page": "https://pakistanlawreports.com/judgments/37-2024-judicial-companies-misc-shahbaz-garments-private-limited-and-others-petitioner-v-s",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/575-2025-const-p-urooba-hannan-w-o-muhammad-humair-ahmed-petitioner-v-s-muhammad-humair-ah",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
