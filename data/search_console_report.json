@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-12-24",
-  "top_queries": [
-    {
-      "query": "yes please",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    }
-  ],
+  "generated_at": "2026-12-25",
+  "top_queries": [],
   "top_pages_by_search": [
     {
       "page": "https://pakistanlawreports.com/judgments/plc-2024-1079",
@@ -16,27 +8,6 @@
       "impressions": 7,
       "ctr": 28.57,
       "position": 3.6
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/4-2017-suit-habib-metropolitan-bank-plaintiff-v-s-m-s-dagra-textile-pvt-ltd-others-defenda",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 3
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/clc-2020-1507",
-      "clicks": 1,
-      "impressions": 2,
-      "ctr": 50.0,
-      "position": 1.5
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/pcrlj-2025-1178",
-      "clicks": 1,
-      "impressions": 4,
-      "ctr": 25.0,
-      "position": 5.8
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
@@ -67,32 +38,11 @@
       "position": 3.5
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/0-2020-suit-damen-shipyards-gorinchem-b-v-plaintiff-v-s-the-ministry-of-maritime-affairs-a",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/203-2025-const-p-m-s-rab-razi-cotton-gining-petitioner-v-s-m-s-cotton-export-corporation-o",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
       "position": 4
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/292-2016-criminal-appeal-bilal-hussain-s-o-muhammad-hanan-appellant-v-s-the-state-responde",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 6
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/35-2022-cr-rev-the-state-through-dag-applicant-v-s-learned-spl-court-offence-in-banks-khi",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 2
     },
     {
       "page": "https://pakistanlawreports.com/judgments/37-2013-criminal-appeal-ali-nawaz-junejo-appellant-v-s-the-state-respondent",
@@ -109,9 +59,51 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/575-2025-const-p-urooba-hannan-w-o-muhammad-humair-ahmed-petitioner-v-s-muhammad-humair-ah",
+      "page": "https://pakistanlawreports.com/judgments/65-2022-civil-revision-samina-nooruddin-ors-applicant-v-s-mst-jameela-begum-ors-respondent",
+      "clicks": 0,
+      "impressions": 3,
+      "ctr": 0,
+      "position": 1.3
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/660-2021-cr-misc-imran-ali-applicant-v-s-sp-jamshoro-respondent",
       "clicks": 0,
       "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/75-2018-spl-sales-tax-ref-a-commissioner-i-r-zone-i-applicant-v-s-m-s-dawlance-pvt-ltd-res",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/clc-2023-2134",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/illegitimate-child-is-state-responsibility",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/pcrlj-2018-797",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 64
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/pcrlj-2021-1032",
+      "clicks": 0,
+      "impressions": 2,
       "ctr": 0,
       "position": 1
     }
