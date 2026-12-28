@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27",
+  "generated_at": "2026-12-28",
   "top_queries": [],
   "top_pages_by_search": [
     {
@@ -19,9 +19,9 @@
     {
       "page": "https://pakistanlawreports.com/",
       "clicks": 0,
-      "impressions": 3,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7
+      "position": 5.8
     },
     {
       "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
@@ -36,13 +36,6 @@
       "impressions": 2,
       "ctr": 0,
       "position": 3.5
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/65-2022-civil-revision-samina-nooruddin-ors-applicant-v-s-mst-jameela-begum-ors-respondent",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
     },
     {
       "page": "https://pakistanlawreports.com/judgments/clc-2023-2134",
@@ -87,13 +80,6 @@
       "position": 7.4
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/pld-2011-quetta-26",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/plj-2001-sc-291-sale-on-the-basis-of-irrevocable-power-of-attorney",
       "clicks": 0,
       "impressions": 1,
@@ -106,6 +92,20 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plj-2011-issueless-widow-cannot-inherit-movable-property-in-shia-law",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 86
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plj-2013-thumb-impression-and-impersonation-case-law",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 3
     }
   ]
 }
