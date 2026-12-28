@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21",
+  "generated_at": "2026-12-28",
   "priority_order": [
     "Criminal Law",
     "Constitutional Law",
@@ -15,7 +15,7 @@
   "details": [
     {
       "topic": "Criminal Law",
-      "total_judgments": 6156,
+      "total_judgments": 6177,
       "full_text_judgments": 1472,
       "highlights_generated": 1384,
       "has_study_guide": true,
@@ -23,7 +23,7 @@
     },
     {
       "topic": "Constitutional Law",
-      "total_judgments": 1095,
+      "total_judgments": 1098,
       "full_text_judgments": 696,
       "highlights_generated": 658,
       "has_study_guide": true,
@@ -39,7 +39,7 @@
     },
     {
       "topic": "Family Law",
-      "total_judgments": 153,
+      "total_judgments": 154,
       "full_text_judgments": 95,
       "highlights_generated": 69,
       "has_study_guide": true,
@@ -47,7 +47,7 @@
     },
     {
       "topic": "Civil Law",
-      "total_judgments": 1040,
+      "total_judgments": 1046,
       "full_text_judgments": 273,
       "highlights_generated": 250,
       "has_study_guide": true,
@@ -55,7 +55,7 @@
     },
     {
       "topic": "Labour & Service",
-      "total_judgments": 211,
+      "total_judgments": 212,
       "full_text_judgments": 63,
       "highlights_generated": 41,
       "has_study_guide": true,
@@ -71,7 +71,7 @@
     },
     {
       "topic": "Tax Law",
-      "total_judgments": 718,
+      "total_judgments": 722,
       "full_text_judgments": 54,
       "highlights_generated": 46,
       "has_study_guide": true,
@@ -79,7 +79,7 @@
     },
     {
       "topic": "Property & Rent",
-      "total_judgments": 370,
+      "total_judgments": 371,
       "full_text_judgments": 206,
       "highlights_generated": 199,
       "has_study_guide": true,
@@ -87,7 +87,7 @@
     },
     {
       "topic": "Company Law",
-      "total_judgments": 509,
+      "total_judgments": 510,
       "full_text_judgments": 9,
       "highlights_generated": 6,
       "has_study_guide": false,
