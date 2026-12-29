@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28",
+  "generated_at": "2026-12-29",
   "top_queries": [],
   "top_pages_by_search": [
     {
@@ -19,9 +19,9 @@
     {
       "page": "https://pakistanlawreports.com/",
       "clicks": 0,
-      "impressions": 4,
+      "impressions": 5,
       "ctr": 0,
-      "position": 5.8
+      "position": 21
     },
     {
       "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
@@ -38,6 +38,13 @@
       "position": 3.5
     },
     {
+      "page": "https://pakistanlawreports.com/judgments/clc-2020-1507",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 11
+    },
+    {
       "page": "https://pakistanlawreports.com/judgments/clc-2023-2134",
       "clicks": 0,
       "impressions": 1,
@@ -50,6 +57,20 @@
       "impressions": 1,
       "ctr": 0,
       "position": 1
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/klr-2018-criminal-cases-74",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 15
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/mld-2019-1415",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 12
     },
     {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2018-797",
@@ -80,32 +101,11 @@
       "position": 7.4
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/plj-2001-sc-291-sale-on-the-basis-of-irrevocable-power-of-attorney",
+      "page": "https://pakistanlawreports.com/judgments/plc-c-s-2020-759",
       "clicks": 0,
       "impressions": 1,
       "ctr": 0,
-      "position": 1
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/plj-2005-report-of-handwriting-expert-obtained-by-high-court-in-a-writ-petition",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 8
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/plj-2011-issueless-widow-cannot-inherit-movable-property-in-shia-law",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 86
-    },
-    {
-      "page": "https://pakistanlawreports.com/judgments/plj-2013-thumb-impression-and-impersonation-case-law",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 3
+      "position": 14
     }
   ]
 }
