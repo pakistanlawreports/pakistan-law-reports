@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30",
+  "generated_at": "2026-12-31",
   "top_queries": [],
   "top_pages_by_search": [
     {
@@ -52,13 +52,6 @@
       "position": 1
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/illegitimate-child-is-state-responsibility",
-      "clicks": 0,
-      "impressions": 1,
-      "ctr": 0,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/judgments/klr-2018-criminal-cases-74",
       "clicks": 0,
       "impressions": 1,
@@ -89,9 +82,9 @@
     {
       "page": "https://pakistanlawreports.com/judgments/pcrlj-2026-548",
       "clicks": 0,
-      "impressions": 5,
+      "impressions": 4,
       "ctr": 0,
-      "position": 7.4
+      "position": 9
     },
     {
       "page": "https://pakistanlawreports.com/judgments/plc-c-s-2020-759",
@@ -106,6 +99,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 13
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plj-2005-report-of-handwriting-expert-obtained-by-high-court-in-a-writ-petition",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 8
     }
   ]
 }
