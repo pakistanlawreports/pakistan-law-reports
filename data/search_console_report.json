@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31",
+  "generated_at": "2027-01-01",
   "top_queries": [],
   "top_pages_by_search": [
     {
@@ -10,18 +10,11 @@
       "position": 3.6
     },
     {
-      "page": "https://pakistanlawreports.com/judgments/plj-2025-quetta-66",
-      "clicks": 1,
-      "impressions": 1,
-      "ctr": 100,
-      "position": 1
-    },
-    {
       "page": "https://pakistanlawreports.com/",
-      "clicks": 0,
-      "impressions": 6,
-      "ctr": 0,
-      "position": 18.5
+      "clicks": 1,
+      "impressions": 8,
+      "ctr": 12.5,
+      "position": 15.4
     },
     {
       "page": "https://pakistanlawreports.com/courts/azad-jammu-kashmir-high-court",
@@ -106,6 +99,13 @@
       "impressions": 1,
       "ctr": 0,
       "position": 8
+    },
+    {
+      "page": "https://pakistanlawreports.com/judgments/plj-2009-sc-626-what-kind-of-cases-family-courts-can-hear",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 18
     }
   ]
 }
